@@ -3,7 +3,7 @@
 * {
 	font-family: Arial;
 	.backgroundImage{
-		background-image: url(assets/img/wrench.png)
+		background-image: url(assets/img/wrench.png);
 		width: 400px;
 		height: 400px;
 	}
